@@ -22,4 +22,4 @@ Over the years, Jira has grown its customer base, and people are using Jira on a
 
 The mentioned endpoints expose parameters that aren't compatible with the new JQL service. Therefore, we’re replacing them with compatible ones.
 
-For a list of replacement endpoints, and other information, see More details below.
+For a list of replacement endpoints, and other information, see More details below. Update!
